@@ -65,7 +65,7 @@ Prácticamente todos los proyectos tienen trabajo pendiente, y Tailspin Toys no 
 2. Busca estas incidencias por su título en lugar de dar por hecho su número:
 
    - Allow users to filter games by category and publisher
-   - Update our repository coding standards
+   - Actualiza las normas de programación de nuestro repositorio
 
 3. Selecciona una incidencia para leer sus detalles. Cada incidencia también sirve como punto de partida para una sesión de agente. Partirás de la incidencia de filtrado después de completar un primer cambio rápido.
 
@@ -80,7 +80,7 @@ Una buena forma de familiarizarse con la aplicación es utilizarla para conocer 
 2. Pregunta a la aplicación cómo funcionan sus sesiones:
 
    ```plaintext
-   How does the GitHub Copilot app use worktrees?
+   ¿Cómo utiliza la aplicación GitHub Copilot los worktrees?
    ```
 
 3. Lee la respuesta en la vista de conversación. Verás que cada sesión se ejecuta en su propio árbol de trabajo de Git aislado, lo que permite ejecutar varios agentes en paralelo sin que sus cambios entren en conflicto. Puedes continuar la conversación o iniciar un chat nuevo en cualquier momento.

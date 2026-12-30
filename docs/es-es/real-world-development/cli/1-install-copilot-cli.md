@@ -86,7 +86,7 @@ Ahora que estás en el prompt de Copilot CLI por primera vez, vamos a marcar com
 3. Haz a Copilot una pregunta sencilla para verificar que funciona:
 
    ```
-   What files are in this project?
+   ¿Qué archivos hay en este proyecto?
    ```
 
 4. Copilot debería explorar el repositorio y ofrecer un resumen de la estructura del proyecto.

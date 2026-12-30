@@ -44,7 +44,7 @@ Las habilidades se pueden invocar directamente mediante un comando con barra dia
 2. Utiliza la indicación siguiente para invocar la habilidad:
 
     ```plaintext
-    Run the quality-checks skill for unit tests, lint, and type checks.
+    Ejecuta la skill `quality-checks` para las pruebas unitarias, el linting y la comprobación de tipos.
     ```
 
 3. Observa el informe final.
@@ -58,9 +58,9 @@ Queremos un informe mejor que indique qué se ha ejecutado, si ha tenido éxito 
 3. Añade la siguiente sección al final del archivo:
 
     ```markdown
-    ## Results output formatting
+    ## Formato de salida de los resultados
 
-    Upon completion, report each command that ran and whether it passed, failed, or was blocked. Include test counts, durations, errors, warnings, and other metrics only when the tool reports them. Identify the next action for any failure or blocker, and never describe a skipped or incomplete check as passed.
+    Al terminar, informa de cada comando ejecutado y si ha sido aprobado, fallido o bloqueado. Incluye recuentos de pruebas, duraciones, errores, advertencias y otras métricas solo cuando la herramienta las informe. Identifica la siguiente acción ante cualquier fallo o bloqueo y nunca describas como aprobada una comprobación omitida o incompleta.
     ```
 
 El archivo se guardará automáticamente.
@@ -73,7 +73,7 @@ Una vez realizado el cambio, veamos cómo funciona. Utilizaremos exactamente la 
 2. Utiliza la indicación siguiente para invocar la habilidad:
 
     ```plaintext
-    Run the quality-checks skill for unit tests, lint, and type checks.
+    Ejecuta la skill `quality-checks` para las pruebas unitarias, el linting y la comprobación de tipos.
     ```
 
 3. Observa el informe final.

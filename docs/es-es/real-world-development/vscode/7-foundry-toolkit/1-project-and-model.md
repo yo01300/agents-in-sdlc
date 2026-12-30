@@ -42,7 +42,7 @@ El kit de herramientas integra en VS Code la exploración de modelos, la impleme
 5. Abre un nuevo chat de Copilot en modo **Agent** y pide:
 
    ```text
-   Show me the open issue about a Backer Concierge assistant and summarize its acceptance criteria.
+   Muéstrame la incidencia abierta sobre un asistente Backer Concierge y resume sus criterios de aceptación.
    ```
 
 6. Confirma que Copilot muestra **Add a Backer Concierge assistant for catalog questions**. Los criterios de aceptación exigen respuestas fundamentadas en los datos, ausencia de cifras de financiación inventadas, una pregunta aclaratoria y una interfaz accesible con cobertura de pruebas de extremo a extremo.
